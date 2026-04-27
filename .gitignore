@@ -17,7 +17,6 @@ Backend/dist/
 Credentials.txt
 
 # Uploads (local only)
-Backend/uploads/
 
 # Logs
 *.log
