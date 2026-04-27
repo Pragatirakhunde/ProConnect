@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+Backend/.env
+Frontend/.env
+
+# Build files
+Frontend/dist/
+Frontend/build/
+Backend/dist/
+Credentials.txt
+
+# Uploads (local only)
+Backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+</gitignore>
